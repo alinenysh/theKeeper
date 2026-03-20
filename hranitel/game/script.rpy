@@ -21,6 +21,7 @@ label start: #prolog
     # directory.
 
     "Происходит пролог"
+    "kijiujuij"
 
     menu:
         "Путь А":
@@ -77,6 +78,7 @@ label will_kill:
 label rest:
     $ good += 1
     "упокоились"
+
 
 
 
